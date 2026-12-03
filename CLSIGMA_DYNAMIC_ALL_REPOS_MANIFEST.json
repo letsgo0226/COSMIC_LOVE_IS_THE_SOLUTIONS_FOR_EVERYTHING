@@ -6,8 +6,8 @@
   "numeric_basis": "derived_after_canonical_encoding",
   "owner": "letsgo0226",
   "mode": "dynamic_github_account_program_identity_go",
-  "repo_count": 196,
-  "program_count": 4093,
+  "repo_count": 200,
+  "program_count": 4123,
   "repo_nodes": [
     {
       "repo": "letsgo0226/-LMN-TRF-MASTER-ENGINE-v2.0",
@@ -98,7 +98,7 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 2
+      "size": 5
     },
     {
       "repo": "letsgo0226/42.sh",
@@ -196,7 +196,7 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 2
+      "size": 5
     },
     {
       "repo": "letsgo0226/CENTRAL_TM",
@@ -259,21 +259,21 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 2360
+      "size": 2533
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 373
+      "size": 380
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING",
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 1979
+      "size": 2044
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING.sh",
@@ -535,6 +535,13 @@
       "size": 7
     },
     {
+      "repo": "letsgo0226/God-s-Mirror",
+      "default_branch": "main",
+      "private": false,
+      "archived": false,
+      "size": 5
+    },
+    {
       "repo": "letsgo0226/God-s-Source-Code",
       "default_branch": "main",
       "private": false,
@@ -630,7 +637,7 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 174590
+      "size": 174593
     },
     {
       "repo": "letsgo0226/OMEGA-LIMIT-QUANTUM-RIEMANN-FREE-FIELD",
@@ -1155,7 +1162,21 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 1199
+      "size": 805
+    },
+    {
+      "repo": "letsgo0226/The_Mirror_Of_God",
+      "default_branch": "main",
+      "private": false,
+      "archived": false,
+      "size": 4
+    },
+    {
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "default_branch": "main",
+      "private": false,
+      "archived": false,
+      "size": 7
     },
     {
       "repo": "letsgo0226/The_Quantum_Engine",
@@ -1204,7 +1225,7 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 3
+      "size": 15
     },
     {
       "repo": "letsgo0226/UTO-Omega-M7",
@@ -1225,7 +1246,14 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 2
+      "size": 5
+    },
+    {
+      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "default_branch": "main",
+      "private": false,
+      "archived": false,
+      "size": 4
     },
     {
       "repo": "letsgo0226/Universal_God_Turing_Machine",
@@ -1834,6 +1862,13 @@
     {
       "repo": "letsgo0226/299792458",
       "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/299792458",
+      "branch": "main",
       "path": "README.md",
       "size": 11,
       "mode": "program_identity_no_digest"
@@ -1843,6 +1878,13 @@
       "branch": "main",
       "path": "URP-Omega-OneLine.sh",
       "size": 1056,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/299792458",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
       "mode": "program_identity_no_digest"
     },
     {
@@ -2653,6 +2695,13 @@
     {
       "repo": "letsgo0226/C",
       "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/C",
+      "branch": "main",
       "path": "README.md",
       "size": 3,
       "mode": "program_identity_no_digest"
@@ -2662,6 +2711,13 @@
       "branch": "main",
       "path": "UUP-Omega-OneLine.sh",
       "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/C",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
       "mode": "program_identity_no_digest"
     },
     {
@@ -6463,6 +6519,20 @@
       "branch": "main",
       "path": "certificates/ACCOUNT_TM_RUN_20261202T020412Z.json",
       "size": 66821,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261202T032602Z.json",
+      "size": 67103,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261203T011642Z.json",
+      "size": 68008,
       "mode": "program_identity_no_digest"
     },
     {
@@ -11102,8 +11172,22 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261202T024752Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261203T011633Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
       "path": "certificates/LATEST_ACCOUNT_TM_RUN.json",
-      "size": 66821,
+      "size": 68008,
       "mode": "program_identity_no_digest"
     },
     {
@@ -13286,6 +13370,13 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
+      "path": "certificates/RESIDENT_AUTO_DEPLOY_20261203T011632Z.json",
+      "size": 1730,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
       "path": "certificates/STATUS.md",
       "size": 240,
       "mode": "program_identity_no_digest"
@@ -14588,6 +14679,13 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
       "branch": "main",
+      "path": "certificates/AUTO_SEAL_20261203T063037Z.json",
+      "size": 4589,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
+      "branch": "main",
       "path": "certificates/LATEST_AUTO_SEAL.json",
       "size": 4589,
       "mode": "program_identity_no_digest"
@@ -14778,7 +14876,7 @@
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING",
       "branch": "main",
       "path": "CLSIGMA_DYNAMIC_ALL_REPOS_MANIFEST.json",
-      "size": 900095,
+      "size": 905392,
       "mode": "program_identity_no_digest"
     },
     {
@@ -17757,6 +17855,34 @@
       "mode": "program_identity_no_digest"
     },
     {
+      "repo": "letsgo0226/God-s-Mirror",
+      "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/God-s-Mirror",
+      "branch": "main",
+      "path": "God-s-Mirror.sh",
+      "size": 1199,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/God-s-Mirror",
+      "branch": "main",
+      "path": "README.md",
+      "size": 14,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/God-s-Mirror",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
+      "mode": "program_identity_no_digest"
+    },
+    {
       "repo": "letsgo0226/God-s-Source-Code",
       "branch": "main",
       "path": ".github/workflows/atgc-managed.yml",
@@ -19615,7 +19741,7 @@
       "repo": "letsgo0226/Notes",
       "branch": "main",
       "path": "books/dolphin-logos/state.json",
-      "size": 39658,
+      "size": 39924,
       "mode": "program_identity_no_digest"
     },
     {
@@ -25464,6 +25590,62 @@
       "mode": "program_identity_no_digest"
     },
     {
+      "repo": "letsgo0226/The_Mirror_Of_God",
+      "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Mirror_Of_God",
+      "branch": "main",
+      "path": "README.md",
+      "size": 19,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Mirror_Of_God",
+      "branch": "main",
+      "path": "The_Mirror_Of_God.sh",
+      "size": 660,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Mirror_Of_God",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "branch": "main",
+      "path": "README.md",
+      "size": 31,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "branch": "main",
+      "path": "The_Ontological_Mirror_of_God.sh",
+      "size": 1842,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
+      "mode": "program_identity_no_digest"
+    },
+    {
       "repo": "letsgo0226/The_Quantum_Engine",
       "branch": "main",
       "path": ".github/workflows/atgc-managed.yml",
@@ -27013,8 +27195,22 @@
     {
       "repo": "letsgo0226/UTO-Omega-Film-Studio",
       "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/UTO-Omega-Film-Studio",
+      "branch": "main",
       "path": "README.md",
       "size": 244,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/UTO-Omega-Film-Studio",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
       "mode": "program_identity_no_digest"
     },
     {
@@ -27216,6 +27412,13 @@
     {
       "repo": "letsgo0226/Universal-System-Photonization-Omega",
       "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal-System-Photonization-Omega",
+      "branch": "main",
       "path": "README.md",
       "size": 38,
       "mode": "program_identity_no_digest"
@@ -27225,6 +27428,41 @@
       "branch": "main",
       "path": "UPSC-Omega-Compatible.sh",
       "size": 1622,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal-System-Photonization-Omega",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "branch": "main",
+      "path": ".github/workflows/atgc-managed.yml",
+      "size": 1286,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "branch": "main",
+      "path": "README.md",
+      "size": 24,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "branch": "main",
+      "path": "Universal_God-s_Mirror.sh",
+      "size": 831,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "branch": "main",
+      "path": "lfp_atgc_tm_2kb.sh",
+      "size": 1503,
       "mode": "program_identity_no_digest"
     },
     {
