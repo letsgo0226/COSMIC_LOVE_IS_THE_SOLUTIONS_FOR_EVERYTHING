@@ -7,7 +7,7 @@
   "owner": "letsgo0226",
   "mode": "dynamic_github_account_program_identity_go",
   "repo_count": 201,
-  "program_count": 4154,
+  "program_count": 4163,
   "repo_nodes": [
     {
       "repo": "letsgo0226/-LMN-TRF-MASTER-ENGINE-v2.0",
@@ -259,21 +259,21 @@
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 808
+      "size": 1033
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 387
+      "size": 401
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING",
       "default_branch": "main",
       "private": false,
       "archived": false,
-      "size": 2175
+      "size": 2240
     },
     {
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING.sh",
@@ -6587,6 +6587,34 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261204T210900Z.json",
+      "size": 68343,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261204T221437Z.json",
+      "size": 68343,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261205T050706Z.json",
+      "size": 68343,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/ACCOUNT_TM_RUN_20261205T072934Z.json",
+      "size": 68342,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
       "path": "certificates/CLOSED_LOOP_20261013T021018Z.json",
       "size": 12831,
       "mode": "program_identity_no_digest"
@@ -7484,6 +7512,13 @@
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
       "path": "certificates/DAEMON_CYCLE_20261204T204131Z.json",
+      "size": 2901,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/DAEMON_CYCLE_20261205T072934Z.json",
       "size": 2901,
       "mode": "program_identity_no_digest"
     },
@@ -11305,8 +11340,43 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261204T205551Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261204T221431Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261205T050701Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261205T072927Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/HARDWARE_VM_LOOP_20261205T072928Z.json",
+      "size": 5629,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
       "path": "certificates/LATEST_ACCOUNT_TM_RUN.json",
-      "size": 68343,
+      "size": 68342,
       "mode": "program_identity_no_digest"
     },
     {
@@ -13524,6 +13594,27 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
       "branch": "main",
+      "path": "certificates/RESIDENT_AUTO_DEPLOY_20261204T221431Z.json",
+      "size": 1730,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/RESIDENT_AUTO_DEPLOY_20261205T050700Z.json",
+      "size": 1730,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
+      "path": "certificates/RESIDENT_AUTO_DEPLOY_20261205T072927Z.json",
+      "size": 1730,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_CLOSED_LOOP_MULTI_FACET",
+      "branch": "main",
       "path": "certificates/STATUS.md",
       "size": 240,
       "mode": "program_identity_no_digest"
@@ -14847,6 +14938,13 @@
     {
       "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
       "branch": "main",
+      "path": "certificates/AUTO_SEAL_20261205T063315Z.json",
+      "size": 4589,
+      "mode": "program_identity_no_digest"
+    },
+    {
+      "repo": "letsgo0226/COSMIC_LOVE_GLOBAL_NOWAR_SDG_FORMAL",
+      "branch": "main",
       "path": "certificates/LATEST_AUTO_SEAL.json",
       "size": 4589,
       "mode": "program_identity_no_digest"
@@ -15037,7 +15135,7 @@
       "repo": "letsgo0226/COSMIC_LOVE_IS_THE_SOLUTIONS_FOR_EVERYTHING",
       "branch": "main",
       "path": "CLSIGMA_DYNAMIC_ALL_REPOS_MANIFEST.json",
-      "size": 916314,
+      "size": 919035,
       "mode": "program_identity_no_digest"
     },
     {
@@ -18066,41 +18164,6 @@
     },
     {
       "repo": "letsgo0226/God-s-Source-Code",
-      "branch": "main",
-      "path": "lfp_atgc_tm_2kb.sh",
-      "size": 1503,
-      "mode": "program_identity_no_digest"
-    },
-    {
-      "repo": "letsgo0226/H-S-0",
-      "branch": "main",
-      "path": ".github/workflows/atgc-managed.yml",
-      "size": 1286,
-      "mode": "program_identity_no_digest"
-    },
-    {
-      "repo": "letsgo0226/H-S-0",
-      "branch": "main",
-      "path": "H(S)=0.sh",
-      "size": 1115,
-      "mode": "program_identity_no_digest"
-    },
-    {
-      "repo": "letsgo0226/H-S-0",
-      "branch": "main",
-      "path": "README.md",
-      "size": 7,
-      "mode": "program_identity_no_digest"
-    },
-    {
-      "repo": "letsgo0226/H-S-0",
-      "branch": "main",
-      "path": "RIEMANN_MACHINE.sh",
-      "size": 823,
-      "mode": "program_identity_no_digest"
-    },
-    {
-      "repo": "letsgo0226/H-S-0",
       "branch": "main",
       "path": "lfp_atgc_tm_2kb.sh",
       "size": 1503,
@@ -30501,6 +30564,10 @@
     {
       "url": "https://api.github.com/user/repos?per_page=100\u0026page=1\u0026affiliation=owner\u0026sort=full_name",
       "error": "{\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#list-repositories-for-the-authenticated-user\",\"status\":\"403\"}"
+    },
+    {
+      "url": "https://api.github.com/repos/letsgo0226/H-S-0/git/trees/main?recursive=1",
+      "error": "Get \"https://api.github.com/repos/letsgo0226/H-S-0/git/trees/main?recursive=1\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
     },
     {
       "url": "https://api.github.com/repos/letsgo0226/MPOC-Omega/git/trees/main?recursive=1",
