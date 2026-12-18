@@ -11,24 +11,24 @@
       "GoRuntime": 1
     },
     "coordinate": "rho=0.5+i*log(1+T_t)",
-    "generation": 1797571844
+    "generation": 1797598480
   },
   "DynamicUpdate": {
     "certificate_path": "CLSIGMA_DYNAMIC_ZERO_SPECTRUM.clcert",
     "manifest_path": "CLSIGMA_DYNAMIC_ALL_REPOS_MANIFEST.json",
     "owner": "letsgo0226",
-    "parent_spectral_index": "183024826280198324773",
+    "parent_spectral_index": "185775906438075940571",
     "self_update_rule": "rerun Go encoder after repository changes or scheduled workflow; CL remains invariant while rho_t changes"
   },
   "ZeroSpectralSpace": {
-    "derived_modulus": 761347,
-    "ln_approx": 46.67107281714973,
-    "raw_spectral_index": "185775906438075495125",
-    "raw_spectral_residue": "315901",
-    "rho": "0.5+i*log(1+185775906438075940571)",
-    "spectral_index": "185775906438075940571",
+    "derived_modulus": 763183,
+    "ln_approx": 46.67840494262534,
+    "raw_spectral_index": "187143044583858115028",
+    "raw_spectral_residue": "319884",
+    "rho": "0.5+i*log(1+187143044583858558327)",
+    "spectral_index": "187143044583858558327",
     "spectral_residue": "0",
-    "zero_balancer": "445446",
+    "zero_balancer": "443299",
     "zero_rule": "spectral_index=raw_spectral_index+((-raw_spectral_index) mod derived_modulus)"
   },
   "checks": {
@@ -43,11 +43,11 @@
   },
   "H": 0,
   "H_CL": 0,
-  "tau": 4679,
+  "tau": 4691,
   "toecomplete": true,
   "status": "accepted",
   "GlobalZE_info": 1,
   "Boundary": "formal finite GitHub account snapshot; no RH proof, no physical zero entropy, no real-world guarantee",
   "boundary": "formal finite GitHub account snapshot; no RH proof, no physical zero entropy, no real-world guarantee",
-  "generated_at_utc": "2026-12-18T05:30:44Z"
+  "generated_at_utc": "2026-12-18T12:54:40Z"
 }
